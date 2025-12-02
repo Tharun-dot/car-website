@@ -1,19 +1,19 @@
-# 🚗 Car Website
+# ReactJS Responsive Automotive Showcase
 
 A simple and responsive **Car Website** built with **React.js**, showcasing car images and a promotional video.
 
 ---
 
-## 🚀 Features
+##  Features
 
-* 🖼️ Displays **car images** in a clean layout
-* 🎥 Plays a **car video** for a better visual experience
-* 📱 **Responsive design** for desktop and mobile
-* ⚡ Built with **React.js** for fast rendering
+*  Displays **car images** in a clean layout
+*  Plays a **car video** for a better visual experience
+*  **Responsive design** for desktop and mobile
+*  Built with **React.js** for fast rendering
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Frontend:** React.js, JSX, CSS
 * **Styling:** CSS / Tailwind / Styled Components (depending on your setup)
@@ -21,7 +21,7 @@ A simple and responsive **Car Website** built with **React.js**, showcasing car 
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 car-website/
@@ -36,7 +36,7 @@ car-website/
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 1. Clone the repository:
 
@@ -66,7 +66,7 @@ car-website/
 
 ---
 
-## 🎯 Future Enhancements
+##  Future Enhancements
 
 * Add **car details** (specs, price, description)
 * Create a **gallery/slider** for multiple car images
@@ -75,7 +75,7 @@ car-website/
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions, issues, and feature requests are welcome!
 Feel free to fork this repo and submit a pull request.
